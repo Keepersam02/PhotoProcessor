@@ -39,4 +39,22 @@ inline void in_error(broad_category cat_, severity sev_, char path[250],
            "in event, file: %.250s, err_str: %.100s, info: %.150s", path,
            err_str, info);
 }
+
+inline void proc_log(broad_category cat_, severity sev_, char path[250],
+                     char err_str[100], char info[150], struct log *log) {
+  log->category = cat_;
+  log->sev = sev_;
+
+  snprintf(log->mess, 749, "proc error, err: %s, path: %s, info: %s", err_str,
+           path, info);
+}
+
+inline void out_log(broad_category cat_, severity sev_, char path[250],
+                    char err_str[100], char info[150], struct log *log) {
+  log->category = cat_;
+  log->sev = sev_;
+
+  snprintf(log->mess, 749, "proc error, err: %s, path: %s, info: %s", err_str,
+           path, info);
+}
 #endif // !log_interface
