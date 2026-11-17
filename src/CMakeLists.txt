@@ -6,6 +6,11 @@ add_library(bpp_lib
   types/file_slab.hpp
   bpp_loop.cpp
   bpp_loop.hpp
+  db/db_manag.cpp
+  db/db_manag.hpp
+  db/log/log_interface.hpp
+  db/log/logger.cpp
+  db/log/logger.hpp
 )
 
 target_compile_options(bpp_lib PRIVATE
@@ -14,6 +19,7 @@ target_compile_options(bpp_lib PRIVATE
   -Wextra;
   -Wpedantic;
   -g;
+  -O1;
   -Wshadow;
   -Wunused;
   >

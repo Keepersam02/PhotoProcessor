@@ -1,6 +1,8 @@
 add_executable(bpp_tests
   src/io/in_t.cpp
   src/bpp_loop_t.cpp
+  src/db/db_manag_t.cpp
+  src/db/log/logger_t.cpp
 )
 
 target_compile_options(bpp_tests PRIVATE
@@ -9,6 +11,7 @@ target_compile_options(bpp_tests PRIVATE
   -Wextra;
   -Wpedantic;
   -g;
+  -O1;
   -Wshadow;
   -Wunused;
   >
