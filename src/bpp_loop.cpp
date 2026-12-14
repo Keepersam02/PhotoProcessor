@@ -2,6 +2,7 @@
 #include "proc/proc.hpp"
 #include "types/file_slab.hpp"
 #include <cstddef>
+#include <cstdint>
 #include <cstdio>
 #include <cstring>
 #include <dirent.h>

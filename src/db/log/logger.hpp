@@ -1,4 +1,5 @@
-#pragma once
+#ifndef LOGGER
+#define LOGGER
 
 #include "log_interface.hpp"
 #include "pthread.h"
@@ -55,3 +56,5 @@ struct log_loop_args {
 void *log_loop(void *arg);
 
 int add_db(log *log, sqlite3 *db);
+
+#endif // !logger

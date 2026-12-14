@@ -1,4 +1,6 @@
+#ifndef LOG_INGERFACE
 #pragma once
+
 #include <cstdint>
 #include <cstdio>
 enum broad_category {
@@ -55,3 +57,4 @@ inline void out_log(broad_category cat_, severity sev_, char path[250],
   snprintf(log->mess, 749, "proc error, err: %s, path: %s, info: %s", err_str,
            path, info);
 }
+#endif // !log_interface
