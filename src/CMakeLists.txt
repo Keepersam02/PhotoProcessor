@@ -28,8 +28,9 @@ target_compile_options(bpp_lib PRIVATE
 target_include_directories(bpp_lib PUBLIC ${CMAKE_CURRENT_SOURCE_DIR})
 
 find_package(PkgConfig REQUIRED)
+find_package(SQLite3 REQUIRED)
 
 pkg_check_modules(LibRaw REQUIRED libraw_r)
 target_include_directories(bpp_lib PRIVATE ${LibRaw_INCLUDE_DIRS})
 
-target_link_libraries(bpp_lib PRIVATE ${LibRaw_LIBRARIES})
+target_link_libraries(bpp_lib PRIVATE ${LibRaw_LIBRARIES} SQLite::SQLite3)

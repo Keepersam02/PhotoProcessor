@@ -3,3 +3,5 @@
 **/build-debug/
 compile_commands.json
 **test/test_images/
+.vscode/luanch.json
+.nvim.lua
